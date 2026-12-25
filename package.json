@@ -1,0 +1,11 @@
+{
+  "name": "chronos",
+  "version": "1.0.0",
+  "description": "Minimalist, keyboard-first timer, workout tracker and progress journal. No dependencies, works offline.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 5178",
+    "test": "node tests/run.js"
+  }
+}

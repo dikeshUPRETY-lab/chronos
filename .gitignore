@@ -1,0 +1,9 @@
+# Local tooling and editor files
+.claude/
+.vscode/
+.idea/
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
+node_modules/
